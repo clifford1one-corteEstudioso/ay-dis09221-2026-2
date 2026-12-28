@@ -129,3 +129,11 @@ tiempo: **7 minutos**
 - G7
 - G5
 - G3
+
+## plantilla g7
+
+Formato: las tablas de Dependencias, Uso de IA e Imágenes están rotas. Los bloques de código dicen .js pero son CSS. Los Objetivos y la Etapa inicial no tienen viñetas.
+Plantilla: quedan restos sin reemplazar ("Nombre del referente", "Cómo se usa, paso a paso…", un comentario <!-- -->) y todas las imágenes dicen "Texto alternativo".
+Contenido: la Implementación repite Input, Procesamiento y Output. Falta subir index.html. Al BOM le falta el total y la impresora. La Persona usuaria es muy corta. Falta explicar el JS de los sliders.
+Archivos: morfa_home .html y sole_sys .html tienen un espacio en el nombre, y hay que revisar si sobran mg/ y uno.png.
+Ortografía: faltan muchas tildes y hay errores de tipeo ("produccto", "distruye", "orrganizacional", "lnternet"…). "MORFA", "Barrio Victoria" y "Chile" van con mayúscula.
