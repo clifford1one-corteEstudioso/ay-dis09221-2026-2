@@ -1,6 +1,6 @@
 # encargo-08
 
-Usando lo que aprendimos en la sesión del 3 de setiembre, deben diseñar y fabricar un objeto lumínico, basado en un concepto de su interés. Usando cartón, tiras LED y la plataforma WLED to an external site..
+Usando lo que aprendimos en la sesión del 3 de septiembre, deben diseñar y fabricar un objeto lumínico, basado en un concepto de su interés, usando cartón, tiras LED y la plataforma WLED.
 
 Dimensiones mínimas 40x40cm.
 

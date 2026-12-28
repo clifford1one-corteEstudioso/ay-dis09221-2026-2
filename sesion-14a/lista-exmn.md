@@ -1,10 +1,10 @@
-# Lista estudiantes examen
+# Lista de estudiantes examen
 
 ## grupo-1
 
 Herramienta de dibujo controlada por una planta.
 
-1. Javiera Corral,
+1. Javiera Corral
 2. Andrés Cuevas
 3. Nicole Forne
 4. Faustina Ruiz
@@ -18,16 +18,16 @@ Experiencia interactiva que, por medio de una máquina, conecta a los transeúnt
 3. Josefa Navas
 4. Javiera Ortega
 
-### grupo-3
+## grupo-3
 
 Memorial interactivo de conmemoración de la dictadura de 1973-1990 de Chile
 
-1. Valentina
+1. Valentina Álvarez
 2. Bruno Jara
 3. Skarlette Legal
 4. Sebastián Mejías
 
-### grupo-4
+## grupo-4
 
 Juego omnipresente urbano y colectivo.
 
@@ -36,7 +36,7 @@ Juego omnipresente urbano y colectivo.
 3. Amanda Venegas
 4. Javiera Zapata
 
-### grupo-5
+## grupo-5
 
 Objeto expositivo que representa simbólicamente al matadero y reflexiona sobre la vida y la muerte
 
@@ -45,16 +45,16 @@ Objeto expositivo que representa simbólicamente al matadero y reflexiona sobre 
 3. Florencia Guzmán
 4. Camila Rodríguez
 
-### grupo-6
+## grupo-6
 
-Proyección interactiva que busca visibilizar sobre los prejuicios hacia las palomas.
+Proyección interactiva que busca visibilizar los prejuicios hacia las palomas.
 
 1. Fernanda Aceituno
 2. Florencia Alvarado
 3. Rocío Díaz
 4. Catalina Toledo
 
-### grupo-7
+## grupo-7
 
 Plataforma de diseño paramétrico de calzado para todo tipo de uso.
 

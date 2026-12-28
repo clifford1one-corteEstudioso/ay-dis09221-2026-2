@@ -1,4 +1,4 @@
-# sesion-02
+# sesion-01b
 
 2026-08-13
 
@@ -6,7 +6,7 @@ Problemática y problema
 
 La problemática es un tema general que encierra múltiples problemas
 
-¿como puedo encontrar una probelmática?
+¿cómo puedo encontrar una problemática?
 
 una de las formas es observar
 
@@ -31,7 +31,7 @@ es importante entender una problemática antes de proponer una solución
 - pensamiento sistémico
 - paciencia
 
-si bien la solución aparece luego de comprender la necesidad, la solución no siempre es atacar la necesidad, se puede ir más allá. Por ejemplo, una app para que personas de la 3ra edad pidan hora al médico, no necesariamente resuelve el problema de que esas personas no van al médico, quizás hay un problema más allá. Quizás no tiene transporte, quizás no confían en agendar por el celular, etc.
+si bien la solución aparece luego de comprender la necesidad, la solución no siempre es atacar la necesidad, se puede ir más allá. Por ejemplo, una app para que personas de la 3ra edad pidan hora al médico, no necesariamente resuelve el problema de que esas personas no van al médico, quizás hay un problema más allá. Quizás no tienen transporte, quizás no confían en agendar por el celular, etc.
 
 ## encargo
 

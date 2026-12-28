@@ -6,7 +6,7 @@
 
 ### primera parte
 
-hoy día tendremos el honor de ser visitados por Emilio Troncoso.
+hoy tendremos el honor de ser visitados por Emilio Troncoso.
 
 - <https://www.uai.cl/proyectos-estudiantes/designlab/relacional>
 - <https://www.facebook.com/Sambla.cl/>
@@ -17,9 +17,9 @@ revisamos la página WLED, interfaz gráfica para programar tiras LED. Luego pro
 
 ## información relevante
 
-hoydía es la fecha límite para actualizar las bitácoras.
+hoy es la fecha límite para actualizar las bitácoras.
 
-luego de la visita de Emilio Troncoso seguiremos viendo materia respecto al ESP32. Por ello, hay que tener en cuenta quiénes no asistireron:
+luego de la visita de Emilio Troncoso seguiremos viendo materia respecto al ESP32. Por ello, hay que tener en cuenta quiénes no asistieron:
 
 - Ariad Guerra
 - Catalina Toledo
@@ -30,28 +30,28 @@ luego de la visita de Emilio Troncoso seguiremos viendo materia respecto al ESP3
 
 ## duplas
 
-- faustina ruiz, ariad guerra
+- Faustina Ruiz, Ariad Guerra
 
-- javiera corral, javiera ortega
+- Javiera Corral, Javiera Ortega
 
-- amanda venegas, josefa navas
+- Amanda Venegas, Josefa Navas
 
-- rocío díaz, camila rodríguez
+- Rocío Díaz, Camila Rodríguez
 
-- florencia alvarado, max tasso
+- Florencia Alvarado, Maximiliano Tasso
 
-- monserrat chavez, sebastian mejias
+- Monserrat Chávez, Sebastián Mejías
 
-- florencia guzman, bruno jara
+- Florencia Guzmán, Bruno Jara
 
-- valentina alvarez, maura garcia
+- Valentina Álvarez, Maura García
 
-- fernanda aceituno, julio andree
+- Fernanda Aceituno, Julio Andree
 
-- aileen vargas, amanda severino
+- Aileen Vargas, Amanda Severino
 
-- luna cornejo, nicole forne
+- Luna Cornejo, Nicole Forne
 
-- javiera zapata, franco moya
+- Javiera Zapata, Franco Moya
 
-- fernando bazaes, andres cuevas
+- Fernando Bazaes, Andrés Cuevas

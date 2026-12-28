@@ -8,9 +8,9 @@ El encargo-11 consta de 3 circuitos que varían en su input y output:
 
 2. Analog In, Analog Out: con un potenciómetro, controlar la intensidad de un LED.
 
-3. Interacción Inalámbrica: a través de su celular, encender un led de manera inalámbrica.
+3. Interacción Inalámbrica: a través de su celular, encender un LED de manera inalámbrica.
 
-El entregable es un archivo .zip, que contiene 3 videos, y 3 archivos de texto con el código, con los siguiente nombres de archivo:
+El entregable es un archivo .zip, que contiene 3 videos, y 3 archivos de texto con el código, con los siguientes nombres de archivo:
 
 parte 1:
 
@@ -27,4 +27,4 @@ parte 3:
 - e11-p3-apellido1-apellido2.mp4
 - e11-p3-apellido1-apellido2.ino
 
-Pueden encontrar la guía que deben seguir para completar este encargo [aquí](../../bibliografia/GUIA_ESP32.pdf). Mucha suerte!
+Pueden encontrar la guía que deben seguir para completar este encargo [aquí](../../bibliografia/GUIA_ESP32.pdf). ¡Mucha suerte!

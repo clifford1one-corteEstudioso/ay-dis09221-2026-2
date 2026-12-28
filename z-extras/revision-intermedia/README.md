@@ -1,6 +1,6 @@
 # revisión intermedia
 
-Debido a circunstancias inesperadas, no hubo sesión 07b. Por ello, agendamos revisiones opcionales, para que puedan corregir, estas personas agendaron:
+Debido a circunstancias inesperadas, no hubo sesión 07b. Por ello, agendamos revisiones opcionales. Estas personas agendaron:
 
 | Hora | Grupo |
 | - | - |
@@ -15,7 +15,7 @@ Debido a circunstancias inesperadas, no hubo sesión 07b. Por ello, agendamos re
 
 ### 1. Nicole Forne
 
-no llegó
+no asistió
 
 ### 2. Valentina Álvarez y Maura García
 

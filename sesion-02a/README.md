@@ -26,7 +26,7 @@ representar lo molesto que es el ruido.
 
 Fernanda Aceituno, Julio Andree
 
-- **expresión, salir a a la luz**
+- **expresión, salir a la luz**
 
 cambia la intensidad y tono del sonido según la luz recibida.
 
@@ -36,7 +36,7 @@ Josefa Navas, Amanda Venegas
 
 - **impulso eléctrico**
 
-un accesorio médico que representa de manera visual los resultados, del medidor de presión.
+un accesorio médico que representa de manera visual los resultados del medidor de presión.
 
 ### grupo-05
 
@@ -68,7 +68,7 @@ Monserrat Chávez, Maura García
 
 - **sincronía: donde 2 cuerpos se encuentran, una conexión se establece**
 
-una persona toca un lado dle circuito, una segunda persona toca otro lado dle circuito. Cuando las personas se tocan entre sí, se cierra el circuito y emite sonido.
+una persona toca un lado del circuito, una segunda persona toca otro lado del circuito. Cuando las personas se tocan entre sí, se cierra el circuito y emite sonido.
 
 ### grupo-09
 
@@ -80,7 +80,7 @@ reinterpretar la perspectiva. El pensamiento como una forma de realidad para cad
 
 ### grupo-10
 
-Skarlette Legal, Catalina Toleado
+Skarlette Legal, Catalina Toledo
 
 - **Metamorfosis, transformación**
 
@@ -112,22 +112,22 @@ representación visual del efecto que tiene el manifestarse, y la importancia de
 
 ### grupo-14
 
-Fernando Bazáes, [Javiera Zapata]
+Fernando Bazaes, [Javiera Zapata]
 
-- **Disperción**
+- **Dispersión**
 
-Visual trabajada con touch designer y processing. Para ver la real intención del arte, hay que enfocarse. Penaliza el distraerse.
+Visual trabajada con TouchDesigner y Processing. Para ver la real intención del arte, hay que enfocarse. Penaliza el distraerse.
 
 ## encargo
 
-para el jueves agosto-20
+para el jueves 20 de agosto
 
-1. **de artefacto a prototipo**: diseñar y fabricar un envoltorio para su prototipo.Tener en cuenta comentarios recibidos hoy. Deben ponerle nombre al proyecto
-2. presentación de 2 minutos: 3 diapositivas: **qué**(2 líneas), **por qué**(inspiración, referencias bibliográficas), **cómo**(diagramas, imágenes, input->procesamiento->output).
+1. **de artefacto a prototipo**: diseñar y fabricar un envoltorio para su prototipo. Tener en cuenta comentarios recibidos hoy. Deben ponerle nombre al proyecto
+2. presentación de 2 minutos: 3 diapositivas: **qué** (2 líneas), **por qué** (inspiración, referencias bibliográficas), **cómo** (diagramas, imágenes, input->procesamiento->output).
 
-para el lunes agosto-24
+para el lunes 24 de agosto
 
-1. lectura-02: escribir un texto de 1 plana en arial 10. Sobre algo que les haya llamado la atención sobre el primer capítulo de ["Weapons of Math Destruction"](../bibliografia/Weapons-of-Math-Destruction-Cathy.pdf)
+1. lectura-02: escribir un texto de 1 plana en Arial 10 sobre algo que les haya llamado la atención en el primer capítulo de ["Weapons of Math Destruction"](../bibliografia/Weapons-of-Math-Destruction-Cathy.pdf)
 2. traer materiales del listado
 
 ## conceptos mencionados

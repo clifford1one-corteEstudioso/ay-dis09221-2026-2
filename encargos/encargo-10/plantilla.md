@@ -48,22 +48,22 @@ El efecto Dunning-Kruger describe un fenómeno en el cual la falta de conocimien
 
 - Distancia entre premisa y resultado
 
-> Lorem ipsum blablabla párrafo
+> Lorem ipsum (párrafo)
 
 - Cosas no conseguidas
 
-> Lorem ipsum blablabla
+> Lorem ipsum
 
 - Descubrimientos al trabajar
 
-> Lorem ipsum blablabla
+> Lorem ipsum
 
 ## Explicación del código (3 aspectos)
 
 ### Bloque de código 1
 
 ```js
-// Tu pedazo de código acá
+// Tu fragmento de código aquí
 ```
 
 Explicación del bloque de código 1
@@ -71,7 +71,7 @@ Explicación del bloque de código 1
 ### Bloque de código 2
 
 ```js
-// Tu pedazo de código acá
+// Tu fragmento de código aquí
 ```
 
 Explicación del bloque de código 2
@@ -79,7 +79,7 @@ Explicación del bloque de código 2
 ### Bloque de código 3
 
 ```js
-// Tu pedazo de código acá
+// Tu fragmento de código aquí
 ```
 
 Explicación del bloque de código 3
@@ -88,7 +88,7 @@ Explicación del bloque de código 3
 
 - IA utilizada(s) y tipo de licencia (pago, gratuita)
 
-> Chatgpt gratis, Claude pagado, etc
+> ChatGPT gratuito, Claude pagado, etc
 
 - Problema a resolver a través de la IA
 
@@ -98,23 +98,23 @@ Explicación del bloque de código 3
 
 ##### Prompt-1
 
-> acá va el prompt 1
+> aquí va el prompt 1
 
 ##### Prompt-2
 
-> acá va el prompt 2
+> aquí va el prompt 2
 
 #### Secciones de código entregadas por la IA
 
 ##### Código-1
 
 ```js
-//código entregado por IA acá
+//código entregado por IA aquí
 ```
 
 ##### Código-2
 
 ```js
-//código entregado por IA acá
+//código entregado por IA aquí
 ```
 

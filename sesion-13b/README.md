@@ -2,21 +2,21 @@
 
 2026-11-12
 
-## Grupo-3: minería, seguridad, deporte y conflicto
+## grupo-3: minería, seguridad, deporte y conflicto
 
 reconocimiento de poses, en base a eso te muestra imágenes de la dictadura de Chile con poses similares.
 
 avances:
 
 - estudio de pictogramas.
-- image recognition funcionando en el compu
+- image recognition funcionando en el computador
 
 tareas:
 
 - hacer diagrama de flujo -> Listo de cómo funciona hasta ahora.
 - definir espacialidad y gráfica -> Ideas de lugar y montaje, moodboard muy primitivo.
 
-## grupo-7: calzado, tiempo futuro e innovación
+## grupo-7: calzado, tiempo, futuro e innovación
 
 calzado paramétrico
 
@@ -44,11 +44,11 @@ tareas:
 
 - definir en qué te beneficia agruparte con otras personas -> no definido aún
 - definir interacciones entre personas -> encontrar a la persona con tu mismo avatar
-- gh desktop -> ultra hiper mega completado
+- gh desktop -> completado
 
 ## grupo-1: cuerpo y biología
 
-dispositivo de visulización y del bienestar de las plantas
+dispositivo de visualización del bienestar de las plantas
 
 avances:
 
@@ -56,7 +56,7 @@ avances:
 
 tareas:
 
-- estudio de interpretación situada: por qué de la relación de la planata con el trabajo -> 
+- estudio de interpretación situada: el porqué de la relación de la planta con el trabajo
 - definir cómo se cambia el papel
 - definir montaje -> definieron cómo se colocan los motores
 
@@ -66,7 +66,7 @@ máquina dispensadora para romper el flujo
 
 avances:
 
-- modelo 3d de la carcasa
+- modelo 3D de la carcasa
 - carcasa a escala de cartón
 - ojos impresos en 3D
 
@@ -76,13 +76,13 @@ tareas:
 - definir cómo es la interrupción del flujo
 - ¿cómo convencemos al usuario de que interactúe?
 
-## grupo-6:simulación y asistencia
+## grupo-6: simulación y apariencia
 
 intervención que busca mejorar la percepción que tienen las personas sobre las palomas
 
 avance:
 
-- audio distorsionado en base a arruyo palomas
+- audio distorsionado en base a arrullo de palomas
 - código con sensor de distancia y pulso
 - video con image recognition, con sensores como input
 
@@ -91,18 +91,18 @@ tareas:
 - definir sensores
 - definir interacción
 
-## grupo-5: percepción eimaginario
+## grupo-5: percepción e imaginario
 
-estrcutura viva que refleja la sensación de 
+estructura viva que refleja la sensación de 
 
 avances:
 
 - probetas con telas que emulan carne
-- muestra de látex casero recubrimiento objeto
-- código que mediante sensor de ldr y sensor de proximidad, controla leds y sonido respectivamente.
+- muestra de látex casero para recubrir el objeto
+- código que mediante sensor LDR y sensor de proximidad, controla LEDs y sonido respectivamente.
 
 tareas:
 
-- definir como resolverán el tema de palpitación
+- definir cómo resolverán el tema de palpitación
 - empezar a construir el objeto
 

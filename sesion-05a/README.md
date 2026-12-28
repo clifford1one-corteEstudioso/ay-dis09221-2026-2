@@ -2,45 +2,45 @@
 
 2026-09-07
 
-hoy tenemos 1 hora para debugguear prototipos, luego entrega del encargo-08.
+hoy tenemos 1 hora para depurar prototipos, luego la entrega del encargo-08.
 
 ## presentaciones
 
 ### grupo-01: Proyección
 
-- amanda venegas, josefa navas
+- Amanda Venegas, Josefa Navas
 
-que la luz se proyecte Mediante patrones repetitivos.
+que la luz se proyecte mediante patrones repetitivos.
 
 comentario: investigar vitrales
 
 ### grupo-02: Curiosidad
 
-- florencia alvarado, max tasso
+- Florencia Alvarado, Maximiliano Tasso
 
 un juguete para gatos que estimula su curiosidad.
 
-comentario: quizás pensar en un packaging que se trasforma en un juguete.
+comentario: quizás pensar en un packaging que se transforma en un juguete.
 
 ### grupo-03: Hongos
 
-- javiera corral, javiera ortega
+- Javiera Corral, Javiera Ortega
 
 Un hongo que emite luz y da descargas eléctricas a quienes lo tocan.
 
-comentario: Les recomiendo investigar el miscelio
+comentario: les recomiendo investigar el micelio
 
 ### grupo-04: Hipnótico
 
-- luna cornejo, nicole forne
+- Luna Cornejo, Nicole Forne
 
 Objeto que juega con el reflejo y las perspectivas.
 
-comentario: hacerlo más inmerisvo, que el usuario pase a llevar las luces.
+comentario: hacerlo más inmersivo, que el usuario pase a llevar las luces.
 
 ### grupo-05: Potencial
 
-- fernanda aceituno, julio andree
+- Fernanda Aceituno, Julio Andree
 
 objeto lumínico que refleja los chakras y sus colores.
 
@@ -48,50 +48,50 @@ comentario: investiguen otros objetos relacionados a la espiritualidad. Encuentr
 
 ### grupo-06: Flujo de Energía
 
-- aileen vargas, amanda severino
+- Aileen Vargas, Amanda Severino
 
-referencia en los árboles de pandora. Leds en un tubo enrollado que cuelga.
+referencia en los árboles de Pandora (*Avatar*). LEDs en un tubo enrollado que cuelga.
 
-comentario: si les gustan la idea de los árboles de pandora, falta un lemento que le brinde sensación de vida y solemnidad
+comentario: si les gusta la idea de los árboles de Pandora, falta un elemento que le brinde sensación de vida y solemnidad
 
 ### grupo-07: Presión Contenida
 
-- monserrat chavez, sebastian mejías
+- Monserrat Chávez, Sebastián Mejías
 
 ### grupo-08: Ilusión / Ilusión de Libertad
 
-- faustina ruiz, ariad guerra
+- Faustina Ruiz, Ariad Guerra
 
 cómo crear movimiento a partir de una secuencia.
 
-comentario: agarrarse de  la metáfora de que los caballos son libertad para las personas, y las personas son cautiverio para los caballos.
+comentario: aprovechar la metáfora de que los caballos son libertad para las personas, y las personas son cautiverio para los caballos.
 
 ### grupo-09: Restos de un Ocaso
 
-- valentina alvarez, maura garcia
+- Valentina Álvarez, Maura García
 
 un manto que refleja la contaminación en el mar
 
-comentario: revisar seaspiracy, y el rumor de por qué sprite cambió el color de sus botellas.
+comentario: revisar *Seaspiracy* y el rumor de por qué Sprite cambió el color de sus botellas.
 
-### grupo-10: interconexión
+### grupo-10: Interconexión
 
-- fernando bazaes, andres cuevas
+- Fernando Bazaes, Andrés Cuevas
 
-un objeto lumínico que reacciona a la música sonando. Contexto de uso en rave o discos.
+un objeto lumínico que reacciona a la música sonando. Contexto de uso en raves o discotecas.
 
-comentario: definir contexto de uso(es pa en vivo o para armar las visuales antes), morfología y justificación de esta.
+comentario: definir contexto de uso (¿es para usar en vivo o para armar las visuales antes?), morfología y justificación de esta.
 
-### grupo-11: Cesura Articular.
+### grupo-11: Cesura Articular
 
-- javiera zapata, franco moya
+- Javiera Zapata, Franco Moya
 
 un objeto lumínico que toma como referente los árboles y la comunicación entre ellos.
 
 comentario: elegir un camino y abstraer más el concepto.
 
-- catalina toledo, skarlette legal
+- Catalina Toledo, Skarlette Legal
 
-- florencia guzman, bruno jara
+- Florencia Guzmán, Bruno Jara
 
-- rocío díaz, camila rodríguez
+- Rocío Díaz, Camila Rodríguez

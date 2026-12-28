@@ -1,5 +1,7 @@
 # sesion-06b
 
+2026-09-24
+
 entrega del [encargo-10](../encargos/encargo-10/README.md)
 
 estuvimos montando hasta las 15:20, adelantamos algo del siguiente encargo y siguiente sesión. Luego comenzamos con las presentaciones.
@@ -10,7 +12,7 @@ estuvimos montando hasta las 15:20, adelantamos algo del siguiente encargo y sig
 
 #### UMBRAL
 
-Instalación lumínica que emula el comportamiento de los hongos y las esporas. Se enciende ocn un sensor de movimiento.
+Instalación lumínica que emula el comportamiento de los hongos y las esporas. Se enciende con un sensor de movimiento.
 
 ### G02: Franco Moya y Javiera Zapata
 
@@ -22,9 +24,9 @@ Instalación tipo pasillo que transmite calma e incomodidad, en 2 fases diferent
 
 #### Exhibición Lumínica
 
-Un atril de exhibición museográfica, que se ilumina, respaldado por estudios sobre la luz reactiva a presencia en musesos.
+Un atril de exhibición museográfica, que se ilumina, respaldado por estudios sobre la luz reactiva a presencia en museos.
 
-### G04: Max Tasso y Florencia Alvarado
+### G04: Maximiliano Tasso y Florencia Alvarado
 
 #### Mueble Interactivo "Cleo"
 
@@ -34,13 +36,13 @@ Un juguete / lugar de descanso para gatos, que se integre a la estética del hog
 
 #### QUIMERA
 
-Iteración de un fenaquistoscopio que reacciona ante la presencia y acción de quien lo observa.
+Iteración de un fenaquistiscopio que reacciona ante la presencia y acción de quien lo observa.
 
 ### G06: Valentina Álvarez y Maura García
 
 #### Transmutación Evocada
 
-Instalación lumínica que utiliza plástico PET reclado de botellas. Funciona como crítica a la contaminación y la intervención humana en la naturaleza.
+Instalación lumínica que utiliza plástico PET reciclado de botellas. Funciona como crítica a la contaminación y la intervención humana en la naturaleza.
 
 ### G07: Aileen Vargas y Amanda Severino
 
@@ -62,9 +64,9 @@ Explora el concepto de potencial. Los chakras, como fuerzas en nuestro interior 
 
 ### G10: Skarlette Legal, Catalina Toledo
 
-#### Iridicencia Activa
+#### Iridiscencia Activa
 
-Prenda reflectora de luz para contexto carrete, Cuenta con la posiblilidad de emitir señales de alerta ante el acoso, la cual llega de manera inalámbrica al celular.
+Prenda reflectora de luz para contexto de fiesta. Cuenta con la posibilidad de emitir señales de alerta ante el acoso, la cual llega de manera inalámbrica al celular.
 
 ### G11: Sebastián Mejías, Monserrat Chávez
 
@@ -76,7 +78,7 @@ lámpara formada a partir de un prisma de caras pentagonales. Representa la eufo
 
 #### Huella
 
-Experiencia interactiva para contexto de exposiciones, ilumina una matriz led que refleja la posición del usuario
+Experiencia interactiva para contexto de exposiciones, ilumina una matriz LED que refleja la posición del usuario
 
 ### G13: Florencia Guzmán y Bruno Jara
 

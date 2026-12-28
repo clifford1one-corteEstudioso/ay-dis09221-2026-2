@@ -3,15 +3,15 @@
 #include <WebServer.h>
 
 // ---- Configuración ----
-const char* NOMBRE_RED = "esp-clifford";  // Cambia por el de tu grupo
-const char* CLAVE_RED  = "alcachofa11";     // Mínimo 8 caracteres
+const char* NOMBRE_RED = "esp-grupo-00";  // Cambia por el de tu grupo
+const char* CLAVE_RED  = "cambiar1234";     // Mínimo 8 caracteres
 const int PIN_LED = 5;                     // En la S3 no existe el GPIO 23
 
 WebServer servidor(80);
 bool ledEncendido = false;
 
 String crearPagina() {
-  String estado = ledEncendido ? "ENCENDIDO" : "APAAAAAGADO";
+  String estado = ledEncendido ? "ENCENDIDO" : "APAGADO";
   String html = "<!DOCTYPE html><html lang='es'><head>";
   html += "<meta charset='UTF-8'>";
   html += "<meta name='viewport' content='width=device-width, initial-scale=1'>";

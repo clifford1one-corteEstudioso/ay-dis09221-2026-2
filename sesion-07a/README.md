@@ -1,10 +1,10 @@
 # sesion-07a
 
-2026-08-28
+2026-09-28
 
-hoy se entrega la [encargo-11](../encargos/encargo-11/) de 3 etapas de introducción a la computación.
+hoy se entrega el [encargo-11](../encargos/encargo-11/) de 3 etapas de introducción a la computación.
 
-## clase vibecoding
+## clase de vibe-coding
 
 Felipe hizo una cápsula de vibe-coding
 

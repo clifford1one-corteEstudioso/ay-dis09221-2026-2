@@ -4,34 +4,34 @@
 
 ### grupo-01
 
-- presente: nicole y andrés
-- ausente: javiera c y faustina
+- presente: Nicole y Andrés
+- ausente: Javiera C y Faustina
 
-### grupo-2
+### grupo-02
 
-- presente: fernando, maura, josefa, javi O
+- presente: Fernando, Maura, Josefa, Javiera O
 
 ### grupo-03
 
-- presente:  valetina, bruno, skarlette, seba
+- presente: Valentina, Bruno, Skarlette, Sebastián
 
-### grupo-4
+### grupo-04
 
-- presente: aileen, amanda v, javiera z
-- ausente: ari
+- presente: Aileen, Amanda V, Javiera Z
+- ausente: Ariad
 
-### grupo-5
+### grupo-05
 
-- presente: julio, camila
-- ausente: florencia G, monse
+- presente: Julio, Camila
+- ausente: Florencia G, Monserrat
 
-### grupo-6
+### grupo-06
 
-- presentes: fernanda, catalina, rocio, florencia a
+- presente: Fernanda, Catalina, Rocío, Florencia A
 
-### grupo-7
+### grupo-07
 
-- presente: luna, franco, amanda s, max
+- presente: Luna, Franco, Amanda S, Maximiliano
 
 ## tabla asignaciones
 
@@ -40,9 +40,9 @@
 | 1 | CYBORG: Cuerpo y biología | Javiera Corral, Andrés Cuevas, Nicole Forne, Faustina Ruiz | Parque Forestal |
 | 2 | MÁQUINAS: Tecnologías y sistemas | Fernando Bazaes, Maura García, Josefa Navas, Javiera Ortega | Paseo Ahumada |
 | 3 | SEGURIDAD: Minería, deporte, conflicto | Valentina Álvarez, Bruno Jara, Skarlette Legal, Sebastián Mejías | Parque Estadio Nacional |
-| 4 | JUEGO URBANO: Cultura, niñeces, comunidad. | Ariad Guerra, Aileen Vargas, Amanda Venegas, Javiera Zapata | Parque Metropolitano |
+| 4 | JUEGO URBANO: Cultura, niñeces, comunidad | Ariad Guerra, Aileen Vargas, Amanda Venegas, Javiera Zapata | Parque Metropolitano |
 | 5 | ARTE: Percepción e imaginario | Julio Andreé, Monserrat Chávez, Florencia Guzmán, Camila Rodríguez | Matadero Franklin |
-| 6 | MASCOTAS: Simulación y apariencia | Fernanda Aceituno, Florencia Alvarado, Rocío Diaz, Catalina Toledo | Plaza de Armas |
+| 6 | MASCOTAS: Simulación y apariencia | Fernanda Aceituno, Florencia Alvarado, Rocío Díaz, Catalina Toledo | Plaza de Armas |
 | 7 | CALZADO: Tiempo, futuro, innovación | Luna Cornejo, Franco Moya, Amanda Severino, Maximiliano Tasso | Calle Victoria |
 
 | N° Grupo | Tema | Lugar |
@@ -50,7 +50,7 @@
 | 1 | CYBORG: Cuerpo y biología | Parque Forestal |
 | 2 | MÁQUINAS: Tecnologías y sistemas | Paseo Ahumada |
 | 3 | SEGURIDAD: Minería, deporte, conflicto | Parque Estadio Nacional |
-| 4 | JUEGO URBANO: Cultura, niñeces, comunidad. | Parque Metropolitano |
+| 4 | JUEGO URBANO: Cultura, niñeces, comunidad | Parque Metropolitano |
 | 5 | ARTE: Percepción e imaginario | Matadero Franklin |
 | 6 | MASCOTAS: Simulación y apariencia | Plaza de Armas |
 | 7 | CALZADO: Tiempo, futuro, innovación | Calle Victoria |

@@ -1,14 +1,11 @@
 # examen
 
-el montaje será del 5 al 8 de diciembre. en conjunto al taller data. En la sala 301.
-
-dónde: Salvador Sanfuentes 2221 sala 301 y auditorio
-cuándo (montaje): examen es el jueves 10 de diciembre a las 09:00hrs
-cuándo: 
-
+- **montaje**: del 5 al 8 de diciembre, en conjunto con el taller de data, en la sala 301
+- **examen**: jueves 10 de diciembre a las 09:00 hrs
+- **dónde**: Salvador Sanfuentes 2221, sala 301 y auditorio
 
 ## entregables
 
 - video
 - ficha tabloide
-- github → usar la [plantilla de documentación](plantilla.md)
+- GitHub → usar la [plantilla de documentación](plantilla.md)

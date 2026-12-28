@@ -2,121 +2,121 @@
 
 ## Grupo-7: Calzado
 
-- paramétrico sin tilde.
-- tienen tildes al revéz en algunos títulos. 
-- qué significa el 60% pérdida? de donde sacaron el dato?
-- las imagenes no tienen pie de foto ni cita aparente
-- quitar el fondo a imágrenes de referentes
-- cuando dicen que lo q no les gusta del referente lo excluyeron, especifiquen
-- revisar orden en q muestran zapato y web, quizas presentarlo en la forma en q lo vive al persona usuaria.
-- cuando hablan de diversos modelo muéstrenlos
-- uds le dan importancia a la medida en talla y cm, pero esta super chiquitito
-- tienen muchas tipografías
-- añadir ODS
+- "paramétrico": revisar la tilde.
+- tienen tildes al revés en algunos títulos.
+- ¿qué significa el 60% de pérdida? ¿De dónde sacaron el dato?
+- las imágenes no tienen pie de foto ni cita aparente.
+- quitar el fondo a las imágenes de referentes.
+- cuando dicen que excluyeron lo que no les gusta del referente, especifiquen.
+- revisar el orden en que muestran el zapato y la web; quizás presentarlo en la forma en que lo vive la persona usuaria.
+- cuando hablan de diversos modelos, muéstrenlos.
+- le dan importancia a la medida en talla y cm, pero aparece en un tamaño muy pequeño.
+- usan muchas tipografías.
+- añadir ODS.
 
 tiempo: **8 minutos**
 
-## Grupo-1: planta
+## Grupo-1: Planta
 
-- traduce y convierte es redundante?
-- donna haraway(año). Mejor poner solo la cita con autor en vez de un texto tan largo
-- buen análisis, sesgo de solución en la reflexión
-- la diapo de qué pasaría, aumentar interlineado
-- envía sin tilde en la parte del procesamiento
-- *¿qué pasaría si pudieramos mapear lo que sienten las plantas a nuestra sensaciones humanas?*
-- explicitar pq es necesario tener 2 microcontroladroes y pq son distintos
-- trduce en un wearable o el wearable es el medio para transmitir
-- compañía silenciosa?
-- afirmaron q nos obliga a percibir que hay seres con otros ritmos.¿si estamos viendo una version acelerada, realmente nos obliga a percibir otro ritmo?
-- la última menos texto más imágenes
-- añadir ODS
+- ¿"traduce" y "convierte" es redundante?
+- Donna Haraway (año). Mejor poner solo la cita con autor en vez de un texto tan largo.
+- buen análisis, sesgo de solución en la reflexión.
+- en la diapositiva de "qué pasaría", aumentar el interlineado.
+- "envía": revisar la tilde en la parte del procesamiento.
+- *¿Qué pasaría si pudiéramos mapear lo que sienten las plantas a nuestras sensaciones humanas?*
+- explicitar por qué es necesario tener 2 microcontroladores y por qué son distintos.
+- ¿se traduce en un wearable o el wearable es el medio para transmitir?
+- ¿compañía silenciosa?
+- afirmaron que "nos obliga a percibir que hay seres con otros ritmos". Si estamos viendo una versión acelerada, ¿realmente nos obliga a percibir otro ritmo?
+- en la última, menos texto y más imágenes.
+- añadir ODS.
 
 tiempo: **7 minutos**
 
 ## Grupo-2: Expendedora
 
-- nombres en la 1ra diapo
-- en los hallasgos poner 2 grandes: 1. no se detienen el flujo 2. hay muchos stickers y arte
-- ta raro como hablaste de la política de arte, y el otro paper no conecta cn los que dijeron
-- la teleton no es solo de Chile
-- breve es cuánto?
-- justifiquen sus decisiones de diseño: pq es sin contacto? pq enfrentadas?
-- super hiper mega bien que colaboren con artistas
-- los nros en los componentes me hace pensaf en la cantidad de unidades
-- pq png o jpg expliquenlo
-- en las tablas pongan la primera fila o columna en negrita o destacada de alguna forma
-- añadir ODS
+- poner los nombres en la primera diapositiva.
+- en los hallazgos, destacar 2 grandes: 1. no se detiene el flujo; 2. hay muchos stickers y arte.
+- no queda clara la explicación sobre la política del arte, y el otro paper no conecta con lo que dijeron.
+- la Teletón no es solo de Chile.
+- ¿"breve" es cuánto?
+- justifiquen sus decisiones de diseño: ¿por qué es sin contacto? ¿Por qué enfrentadas?
+- muy bien que colaboren con artistas.
+- los números en los componentes se pueden confundir con la cantidad de unidades.
+- expliquen por qué PNG o JPG.
+- en las tablas, poner la primera fila o columna en negrita o destacada de alguna forma.
+- añadir ODS.
 
 tiempo: **9 minutos**
 
-## Grupo-3: Estadio nacional
+## Grupo-3: Estadio Nacional
 
-- en torno(?)
-- dicen mucho "como que"
-- material está muy cerca del texto q tienen abajo
-- ta muy desordenada la ppt, alinear imágenes y textos
-- la frase en grande ajustenla para eliminar la viuda
-- que significa la tortura de 1973?
-- tienen titulos en distintos lugares tamaños y pesos
-- está casi todas las diapos todo muy apretadas
-- el rlelato del flujo no se condice con el diagrama
-- referentes: tecnológicamente lleva tilde
-- los mails están justificados a la izquierda
-- en un concierto suelen poner al inicio los temas con menor bpm, y alfinal los con mayor bpm. EN su caso parte skarlette con energía luego sigue bruno y seba con un ritmo mucho mas lento. Equiparen ritmo o diséñenlo estratégicamente
-- añadir ODS
+- revisar el uso de "en torno".
+- repiten mucho "como que".
+- el material está muy cerca del texto que tiene abajo.
+- la presentación está desordenada: alinear imágenes y textos.
+- ajustar la frase en grande para eliminar la viuda.
+- ¿qué significa "la tortura de 1973"?
+- los títulos tienen distintos lugares, tamaños y pesos.
+- en casi todas las diapositivas los elementos están muy apretados.
+- el relato del flujo no se condice con el diagrama.
+- referentes: "tecnológicamente" lleva tilde.
+- los correos están justificados a la izquierda.
+- en un concierto se suelen poner al inicio los temas con menor BPM y al final los de mayor BPM. En su caso parte Skarlette con energía y luego siguen Bruno y Sebastián con un ritmo mucho más lento. Equiparen el ritmo o diséñenlo estratégicamente.
+- añadir ODS.
 
 tiempo: **8,5 minutos**
 
 ## Grupo-4: Juego
 
-- ajusten la distancia entre la T y el resto de la palabra
-- si ponene el taller pongan la sección
-- nombres en orden alfabético
-- la frase qieda como que el uso pasivo y solitario da sentido
-- centrar textos verticalmente
-- santiaguino quizas es subjetivo, mejor "local"
-- pq algunas veces cenitnela como titulo y otras como bajada?
-- elementos del juego: muhco texto
-- el número se pone con 2 digitos cuando se enumeran más de 9 cosas
-- algunos tienen punto seguido otros no
-- pq retos en plural y incenitov en singular?
-- equilibrar tamaño personajes
-- los titulos tienen distintos tamaños en la diapo de psnjes
-- pq 18-35?
-- en la parte dnd hablan de código mucha info y toda con el mismo peso
-- ponerle borde mockup de celu
-- en vez de nombrar países nombrar lugares
-- reunete lleva tilde, misiones no lleva tilde, diviertete lleva tilde
+- ajustar la distancia entre la T y el resto de la palabra.
+- si ponen el taller, pongan la sección.
+- nombres en orden alfabético.
+- la frase queda como si el uso pasivo y solitario diera sentido.
+- centrar los textos verticalmente.
+- "santiaguino" quizás es subjetivo, mejor "local".
+- ¿por qué "centinela" aparece algunas veces como título y otras como bajada?
+- elementos del juego: mucho texto.
+- el número se pone con 2 dígitos cuando se enumeran más de 9 cosas.
+- algunos textos tienen punto y otros no.
+- ¿por qué "retos" está en plural e "incentivo" en singular?
+- equilibrar el tamaño de los personajes.
+- los títulos tienen distintos tamaños en la diapositiva de personajes.
+- ¿por qué 18-35?
+- en la parte donde hablan de código hay mucha información, toda con el mismo peso.
+- poner borde al mockup de celular.
+- en vez de nombrar países, nombrar lugares.
+- "reúnete" y "diviértete" llevan tilde, "misiones" no.
 
 tiempo: **10 minutos**
 
 ## Grupo-5: Matadero
 
-- nombres en orden alfabético
-- artística tilde
-- buscar imitar? o busca transmitirle al user?
-- quitar pronombre, hay textos desajustados con su caja
-- ver si matadero franklin es con mayúscula pq es nombre propio.
-- creo q es el unico titulo no es mayuscula
-- eje conceptual: siento q tiene mucho interletrado
-- referentes: qué importa la nacionalidad? si importa ponganla en todes.
-- secuencia func: eliminar viudas, que significa luz palpita?
-- mide que la perosna se acerca? o mide distancia?
-- esquema func: alinear y ajustar elementos. hacía sin tilde
-- servomotor dice pausado y rapido o algo asi, es un oximoron(?)
+- nombres en orden alfabético.
+- "artística" lleva tilde.
+- ¿busca imitar o busca transmitirle algo a la persona usuaria?
+- quitar el pronombre; hay textos desajustados con su caja.
+- revisar si "Matadero Franklin" va con mayúscula por ser nombre propio.
+- parece ser el único título que no va en mayúscula.
+- eje conceptual: tiene mucho interletrado.
+- referentes: ¿qué importa la nacionalidad? Si importa, ponerla en todos.
+- secuencia de funcionamiento: eliminar viudas. ¿Qué significa "luz palpita"?
+- ¿mide que la persona se acerca o mide distancia?
+- esquema de funcionamiento: alinear y ajustar elementos. "Hacia" va sin tilde.
+- el servomotor se describe como pausado y rápido a la vez: ¿es un oxímoron?
 
 tiempo: **9,5 minutos**
 
-## Grupo-6: paloma
+## Grupo-6: Paloma
 
-- nombres en orden alfabético
-- no suele ser apreciada(?)
-- genera respuestas visuales o emite?
-- poner año a las citas
-- igualar tiempos verbales, automatiza**ción** o calsific**ar**
-- eliminar vuidas
-- citar en las boletas, quizas en apa
-- en input algunos textos no tiene punto final
+- nombres en orden alfabético.
+- revisar la frase "no suele ser apreciada".
+- ¿genera respuestas visuales o las emite?
+- poner año a las citas.
+- igualar formas verbales: automatiza**ción** o clasific**ar**.
+- eliminar viudas.
+- citar en las boletas, quizás en APA.
+- en input, algunos textos no tienen punto final.
 
 tiempo: **7 minutos**
 

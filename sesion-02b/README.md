@@ -12,18 +12,18 @@ una alarma dentro de la almohada que debe ser agitada y golpeada para mitigar el
 
 | ítem | puntaje | comentario |
 | - | - | - |
-| conceptualización | 0.8 | la clase pasada hablaban de lo negativo de las alarmas, si van a ahondar en eso, que se a más exagerado |
+| conceptualización | 0.8 | la clase pasada hablaban de lo negativo de las alarmas, si van a ahondar en eso, que sea más exagerado |
 | prototipo | 0.8 | no tiene definido cómo se apaga, por ahora es un botón |
 | presentación | 1 | |
 | discurso | 1 | |
 
-comentario: falta más potencia en el concepto, podrían exagerar más la acción que apague la lámina.
+comentario: falta más potencia en el concepto, podrían exagerar más la acción que apague la alarma.
 
 ### Visualizador Sonoro
 
 Javiera Corral, Javiera Ortega
 
-perona con la cabeza colgando, cuando sensa un ruido fuerte, su cuerpo de ilumina y cabeza vibra.
+persona con la cabeza colgando, cuando detecta un ruido fuerte, su cuerpo se ilumina y su cabeza vibra.
 
 | ítem | puntaje | comentario |
 | - | - | - |
@@ -43,7 +43,7 @@ Andrés Cuevas, Faustina Ruiz
 | ítem | puntaje | comentario |
 | - | - | - |
 | conceptualización | 1 | muy buen concepto |
-| prototipo | 0.8 | el concepto de que sea de a 2 no se corresponde con un prototipo con 2 perillas a 20cm de distancia |
+| prototipo | 0.8 | el concepto de que sea de a 2 no se corresponde con un prototipo con 2 perillas a 20 cm de distancia |
 | presentación | 1 | |
 | discurso | 1 | |
 
@@ -53,16 +53,16 @@ comentario: muy buenos referentes.
 
 Skarlette Legal, Catalina Toledo
 
-una mariposa que al sensar la presencia humana, se enciende una luz roja que indica algo negativo.
+una mariposa que al detectar la presencia humana, se enciende una luz roja que indica algo negativo.
 
 | ítem | puntaje | comentario |
 | - | - | - |
 | conceptualización | 1 | muy buena conceptualización de su investigación |
 | prototipo | 0.9 | muy buen prototipo, si quieren que sea una sorpresa deberían esconder el sensor |
-| presentación | 0.9 | ojo con la ortografía |
+| presentación | 0.9 | revisar la ortografía |
 | discurso | 1 | buen discurso |
 
-comentario: quizás toma más fuerza si al acercarte se apaga luz, dando a entender que la presencia humana mató a la mariposa. Muy buenos referentes, investigación y discurso.
+comentario: quizás toma más fuerza si al acercarte se apaga la luz, dando a entender que la presencia humana mató a la mariposa. Muy buenos referentes, investigación y discurso.
 
 ### Teclado Musical
 
@@ -74,8 +74,8 @@ teclado musical
 | - | - | - |
 | conceptualización | 1 | |
 | prototipo | 1+ | |
-| presentación | 0.8 | ojo con la ortografía, muy buenos los diagramas |
-| discurso | 1 | se nota la preparacíon |
+| presentación | 0.8 | revisar la ortografía, muy buenos los diagramas |
+| discurso | 1 | se nota la preparación |
 
 ### CONTACTO - irrupción
 
@@ -85,7 +85,7 @@ artefacto que responde al contacto. Transforma el contacto físico en una respue
 
 | ítem | puntaje | comentario |
 | - | - | - |
-| conceptualización | 0.8 | poco claro la mística del proyecto |
+| conceptualización | 0.8 | poco clara la mística del proyecto |
 | prototipo | 1 | bien el prototipo, tiene complejidad |
 | presentación | 1 | |
 | discurso | 1 | |
@@ -98,16 +98,16 @@ comentario: el circuito logra un objetivo llamativo y complejo, la conceptualiza
 
 Accesorio interactivo que refleja la mente humana. Un artefacto sonoro totalmente expuesto
 que refleja la complejidad, realidad y vulnerabilidad de nuestras mentes y de cómo pensamos.
-El movimiento natural de cubrirse el pecho, cuando sucede, esto se tapa un LDR y el circuito emite un sonido, que es una representación de tu ansiedad.
+El movimiento natural de cubrirse el pecho, cuando sucede, tapa un LDR y el circuito emite un sonido, que es una representación de tu ansiedad.
 
 | ítem | puntaje | comentario |
 | - | - | - |
 | conceptualización | 1 |  |
 | prototipo | 1 | |
 | presentación | 1 | |
-| discurso | 1 | buen discurso: claro y buena narativa |
+| discurso | 1 | buen discurso: claro y buena narrativa |
 
-comentario: lo encontré my bonito como accesorio, y un concepto muy potente
+comentario: lo encontré muy bonito como accesorio, y un concepto muy potente
 
 ### Buglife
 
@@ -119,10 +119,10 @@ basado en el movimiento de las luciérnagas.
 | - | - | - |
 | conceptualización | 0.8 | falta un contexto de uso |
 | prototipo | 1 | |
-| presentación | 0.9 | Pusieron un apellido con minúscula |
+| presentación | 0.9 | hay un apellido con minúscula |
 | discurso | 1 | |
 
-comentario: muy interesante. Falta situarlo en un contexto, podría ser para un insectario, donde permite a las personas ver a los bichos sin perturbar a estos con luces prolongadas.
+comentario: muy interesante. Falta situarlo en un contexto, podría ser para un insectario, donde permite a las personas ver a los insectos sin perturbar a estos con luces prolongadas.
 
 ### Impulso Eléctrico
 
@@ -134,7 +134,7 @@ Aparato médico de representación de datos para comprensión intuitiva.
 | - | - | - |
 | conceptualización | 0.9 | aclarar si es pulso o presión, falta definir contexto de uso. |
 | prototipo | 1 | me hubiera gustado ver más evolución del prototipo respecto al de la clase pasada |
-| presentación | 0.9 | ojo con la ortografía. Buena diagramación |
+| presentación | 0.9 | revisar la ortografía. Buena diagramación |
 | discurso | 1 | |
 
 comentario: buena investigación cuantitativa. Buen discurso. Hay que encontrarle el propósito o mística para darle potencia al proyecto.
@@ -144,13 +144,13 @@ comentario: buena investigación cuantitativa. Buen discurso. Hay que encontrarl
 Ariad Guerra, Franco Moya
 
 Objeto interactivo que refleja de forma cáustica la
-intermitencia de luz a travez del agua.
+intermitencia de luz a través del agua.
 
 | ítem | puntaje | comentario |
 | - | - | - |
 | conceptualización | 1 |  |
 | prototipo | 1+ | coherente, arriesgado, innovador, buena mística |
-| presentación | 1+ | hermosa ppt |
+| presentación | 1+ | hermosa presentación |
 | discurso | 1+ | se nota el conocimiento de su proyecto |
 
 comentarios: muy buena presentación, interesante estudio de referente.
@@ -165,9 +165,9 @@ luminiscencia.
 
 | ítem | puntaje | comentario |
 | - | - | - |
-| conceptualización | 0.9 | no veo la relación entre el prototipo y el conepto |
+| conceptualización | 0.9 | no veo la relación entre el prototipo y el concepto |
 | prototipo | 1 | me hubiera gustado ver más evolución respecto al prototipo de la semana pasada |
-| presentación | 0.9 | ojo con la ortografía |
+| presentación | 0.9 | revisar la ortografía |
 | discurso | 1 | |
 
 ### Entropía
@@ -195,7 +195,7 @@ Herramienta de comunicación alternativa. Permite comunicar tus necesidades sin 
 | ítem | puntaje | comentario |
 | - | - | - |
 | conceptualización | 1 | |
-| prototipo | 0.5 | no había necesidad de usar arduino. EL sonido que hace no se corresponde con lo que quiere lograr |
+| prototipo | 0.5 | no había necesidad de usar Arduino. El sonido que hace no se corresponde con lo que quiere lograr |
 | presentación | 0.9 | mucho texto |
 | discurso | 1 | buena narrativa y discurso |
 
@@ -203,7 +203,7 @@ comentario: me gusta la idea del concepto, pero le falta trabajo.
 
 ### U
 
-Monserrat Chavez, Maura García
+Monserrat Chávez, Maura García
 
 experiencia interactiva que busca hacer visible una conexión invisible
 
@@ -223,18 +223,18 @@ circuitos, input procesamiento y output, energía
 ### encargo lunes
 
 - lámina A4
-- proyecto update
-- ya no hay q traer los materiales aún(lunes 31)
+- avance del proyecto
+- aún no hay que traer los materiales (se traen el lunes 31)
 
 ## referentes y páginas relevantes
 
-- [Drawidio](https://drawdio.com/)
+- [Drawdio](https://drawdio.com/)
 - [Daniel Rozin](https://www.smoothware.com/danny/index.html)
 - [Marcel Duchamp](https://es.wikipedia.org/wiki/Marcel_Duchamp)
 - [La cascada - Marcel Duchamp](https://es.wikipedia.org/wiki/%C3%89tant_donn%C3%A9s)
-- [Cathy O'neil](https://cathyoneil.org/)
+- [Cathy O'Neil](https://cathyoneil.org/)
 - [BE WATER](https://www.waw-collection.com/portfolio/be-water-lamp/)
-- [KOVAKANT](https://howtogetwhatyouwant.at/)
+- [KOBAKANT](https://howtogetwhatyouwant.at/)
 - [Zimoun](https://zimoun.net/)
 - [Andy Goldsworthy](https://andygoldsworthystudio.com/)
 - [Salman Khoshroo](https://www.frameandflame.com/p/shocking-intersection-art-tech-revealed)

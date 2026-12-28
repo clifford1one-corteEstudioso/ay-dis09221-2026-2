@@ -7,4 +7,4 @@ Formato:
 - tipografía Arial 10
 - espaciado simple
 - no se permite el uso de IA para la redacción
-- la entrega debe ser en formato docx, doc, markdown, pdf o link a repositorio(en ese caso revisar que este no sea privado)
+- la entrega debe ser en formato docx, doc, markdown, pdf o link a repositorio (en ese caso revisar que este no sea privado)

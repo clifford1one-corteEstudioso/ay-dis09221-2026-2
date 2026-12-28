@@ -6,10 +6,10 @@ Qué es: una exposición
 
 ### integrantes g1
 
-- faustina: investigación y diseño gráfico
-- nicole: código, investigación y diseño sensores
-- andrés: código, prototipo, circuito
-- javiera c: gestión e investigación
+- Faustina: investigación y diseño gráfico
+- Nicole: código, investigación y diseño sensores
+- Andrés: código, prototipo, circuito
+- Javiera C: gestión e investigación
 
 | entregables | trajeron |
 | - | - |
@@ -20,24 +20,24 @@ Qué es: una exposición
 
 ### integrantes g2
 
-- fernando: investigación, desarrollo y diseño reconocimiento imagenes
-- maura: diseño gráfico
-- josefa: diseño UI
-- javiera o: electrónica, impresión 3d
+- Fernando: investigación, desarrollo y diseño reconocimiento de imágenes
+- Maura: diseño gráfico
+- Josefa: diseño UI
+- Javiera O: electrónica, impresión 3D
 
 | entregables  | trajeron |
 | - | - |
 | prototipo | Sí |
-| flujo impreso | no |
+| flujo impreso | No |
 
 ## grupo-3: conmemoración
 
 ### integrantes g3
 
-- skarlette: investigación textos y hacer e investigar código
-- valentina: estilo gráfico e investigación gráfica
-- sebastián: terreno, bajada de información
-- bruno: investigación, terreno, testeo
+- Skarlette: investigación textos y hacer e investigar código
+- Valentina: estilo gráfico e investigación gráfica
+- Sebastián: terreno, bajada de información
+- Bruno: investigación, terreno, testeo
 
 | entregables  | trajeron |
 | - | - |
@@ -46,58 +46,58 @@ Qué es: una exposición
 
 ## grupo-4: juego y comunidad
 
-### integrantes G4
+### integrantes g4
 
-- javiera z: investigación
-- amanda v: investigación
-- ariad: código, protipo
-- aileen: bajada de infromación, vocera
+- Javiera Z: investigación
+- Amanda V: investigación
+- Ariad: código, prototipo
+- Aileen: bajada de información, vocera
 
 | entregables  | trajeron |
 | - | - |
 | prototipo | Sí |
-| flujo impreso | no |
+| flujo impreso | No |
 
 ## grupo-5: matadero
 
-### integrantes G5
+### integrantes g5
 
-- camila: investigación
-- julio:
-- florencia g:
-- monserrat:
+- Camila: investigación
+- Julio:
+- Florencia G:
+- Monserrat:
 
 | entregables  | trajeron |
 | - | - |
-| prototipo | sí |
+| prototipo | Sí |
 | flujo impreso | Sí |
 
 ## grupo-6: palomas
 
-### integrantes G6
+### integrantes g6
 
-- florencia a: investigación
-- fernanda: pruebas de sonido, investigación referentes
-- catalina: diseño y desarrollo web
-- rocío: desarrollo código, prototipo electrónico
+- Florencia A: investigación
+- Fernanda: pruebas de sonido, investigación referentes
+- Catalina: diseño y desarrollo web
+- Rocío: desarrollo código, prototipo electrónico
 
 | entregables  | trajeron |
 | - | - |
 | prototipo |  |
-| flujo impreso | no |
+| flujo impreso | No |
 
 ## grupo-7: calzado
 
 Qué es: una herramienta
 
-### integrantes G7
+### integrantes g7
 
-- franco: investigación
-- amanda s: realización gráfica
-- luna: realización gráfica, diseño UI, prueba material
-- max: modelado 3d, desarrollo página
+- Franco: investigación
+- Amanda S: realización gráfica
+- Luna: realización gráfica, diseño UI, prueba material
+- Maximiliano: modelado 3D, desarrollo página
 
 | entregables  | trajeron |
 | - | - |
-| prototipo | sí |
-| flujo impreso | sí |
+| prototipo | Sí |
+| flujo impreso | Sí |

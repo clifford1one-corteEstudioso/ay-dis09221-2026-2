@@ -2,7 +2,7 @@
 
 2026-08-27
 
-hoy día entrega formal del prototipo hast ahora.
+hoy es la entrega formal del prototipo.
 
 Montaje según lo hablado en clases.
 
@@ -18,7 +18,7 @@ dos duplas deberán presentar su proyecto. El grupo a presentar se determinará 
 
 presentaron:
 
-- Fernanda Acevedo, Julio Andree: Lux-Aria
+- Fernanda Aceituno, Julio Andree: Lux-Aria
 - Fernando Bazaes, Javiera Zapata: Entropía
 - Monserrat Chávez, Maura García: U
 
@@ -28,7 +28,7 @@ presentaron:
 
 Bruno Jara, Florencia Guzmán
 
-super bien la reflexión que scaron en torno a las complicaciones que tuvieron. Bien expresado su concepto, falta vocabulario técnico.
+muy buena la reflexión que sacaron en torno a las complicaciones que tuvieron. Bien expresado su concepto, falta vocabulario técnico.
 
 ### Alma
 
@@ -46,13 +46,13 @@ Bien el montaje y bien situado el proyecto. Todo bien justificado. Podría ser m
 
 Andrés Cuevas, Faustina Ruiz
 
-bien aterrizado el concepto. Esta super buena la idea de que vaya intensificandose hasta que estalle, pero no lo ví en la vida real. Me gusta el dispositivo, le falta un poco de oficio. Podrían haber diseñados más intencionalmente la interacción, queda un poco al debe.
+bien aterrizado el concepto. Está muy buena la idea de que vaya intensificándose hasta que estalle, pero no lo vi en la vida real. Me gusta el dispositivo, le falta un poco de oficio. Podrían haber diseñado más intencionalmente la interacción, queda un poco en deuda.
 
 ### Entropía
 
 Fernando Bazaes, Javiera Zapata
 
-espectacular montaje. bien la forma a la que llegaron tanto para la disperción como para el estado de atención.
+espectacular montaje. bien la forma a la que llegaron tanto para la dispersión como para el estado de atención.
 
 ### Autómata musical
 
@@ -76,13 +76,13 @@ Buen entendimiento de los conceptos técnicos del proyecto. Siento que el contex
 
 Florencia Alvarado, Maximiliano Tasso
 
-tienen bien claro lo que es su proyecto y lo comunican bien. Se nota su esfuerzo y trabajo. Buen montaje, faltó que sonara más fuerte. SI bien está genial la abstracción del piano, podría estar mejor justificado que sea un medusa.
+tienen bien claro lo que es su proyecto y lo comunican bien. Se nota su esfuerzo y trabajo. Buen montaje, faltó que sonara más fuerte. Si bien está genial la abstracción del piano, podría estar mejor justificado que sea una medusa.
 
 ### Vistas Cáusticas
 
 Ariad Guerra, Franco Moya
 
-muy bonito el case, muy adoc con el concepto. Deberían haber definido la interacción y que no sea a decisión de cada usuario cómo lo empuja. Si el meneo hubiera sido en el otro eje, el movimiento del agua se hubiera perpetuado por más tiempo. Muy bien el proceso y la reflexión sobre este.
+muy bonito el case, muy ad hoc con el concepto. Deberían haber definido la interacción y que no sea a decisión de cada usuario cómo lo empuja. Si el meneo hubiera sido en el otro eje, el movimiento del agua se hubiera perpetuado por más tiempo. Muy bien el proceso y la reflexión sobre este.
 
 ### oye, disculpa
 
@@ -110,7 +110,7 @@ el envoltorio está hermoso, con mucho sentido, súper bien. Además, suena herm
 
 ## comentarios de cierre
 
-- brutal, en solo 3 semanas
-- gente q vi trabajando en vivo
-- subir cosas a la tarea en canvas
-- caro recuerda q mandaremos texto
+- gran avance en solo 3 semanas
+- se vio trabajo en clases
+- subir cosas a la tarea en Canvas
+- Carolina recuerda que enviaremos un texto

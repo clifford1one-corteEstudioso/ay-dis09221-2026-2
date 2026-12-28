@@ -11,7 +11,7 @@ Web app hecha con Apps Script: cada estudiante ingresa 3 temas que le gustan y l
 5. Guarda y recarga la planilla: aparece el menú **Grupos**.
 6. **Implementar → Nueva implementación → Aplicación web**
    - Ejecutar como: **Yo**
-   - Quién tiene acceso: **Cualquier usuario** (o solo tu dominio UC)
+   - Quién tiene acceso: **Cualquier usuario** (o solo tu dominio UDP)
 7. Comparte la URL `/exec` con los estudiantes (o como código QR en clases).
 
 ## Cómo armar los grupos

@@ -6,11 +6,11 @@ Diseñar y fabricar un envoltorio para su prototipo. Tener en cuenta comentarios
 
 Preparar una presentación de 2 minutos que conste de 3 diapositivas:
 
-1. qué(2 líneas)
+1. qué (2 líneas)
 
-2. por qué(inspiración, referencias bibliográficas)
+2. por qué (inspiración, referencias bibliográficas)
 
-3. cómo(diagramas, imágenes, input->procesamiento->output)
+3. cómo (diagramas, imágenes, input->procesamiento->output)
 
 ## entrega
 
